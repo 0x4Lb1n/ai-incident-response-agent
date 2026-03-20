@@ -33,7 +33,7 @@ The system simulates a real-world IT/SOC assistant capable of detecting service 
 
 ## 🧪 Failure Simulation (Port Conflict Test)
 
-
+![Port Conflict](screenshots/port-conflict.png)
 
 Simulated a real-world failure scenario by stopping the Docker container and running a Python HTTP server on the same port (8090), creating a port conflict.
 
@@ -45,7 +45,7 @@ This allowed the AI agent to investigate the issue, identify the root cause, and
 
 ### ⚙️ n8n Workflow
 
-
+![Workflow](screenshots/workflow.png)
 
 AI-powered monitoring workflow built in n8n integrating Gemini AI, CLI tools, and Telegram alerts.
 
@@ -53,7 +53,7 @@ AI-powered monitoring workflow built in n8n integrating Gemini AI, CLI tools, an
 
 ### 🧠 AI Analysis & Approval Request
 
-
+![AI Analysis](screenshots/ai-analysis.png)
 
 AI agent identifies root cause (container stopped + port conflict) and requests approval before executing corrective actions.
 
@@ -61,7 +61,7 @@ AI agent identifies root cause (container stopped + port conflict) and requests 
 
 ### ✅ Automated Recovery
 
-
+![Recovery](screenshots/recovery.png)
 
 AI agent successfully resolves the issue by terminating the conflicting process and restarting the Docker container, restoring service availability.
 
@@ -69,7 +69,7 @@ AI agent successfully resolves the issue by terminating the conflicting process 
 
 ### 🐳 Infrastructure Verification
 
-
+![Docker Status](screenshots/docker-status.png)
 
 Verified that the AI-executed commands successfully restored the service. The Docker container is running after resolving the issue.
 
